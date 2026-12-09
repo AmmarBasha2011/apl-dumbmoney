@@ -1,20 +1,20 @@
 {
-  "name": "dumbmoney",
-  "package": "dumbmoney",
-  "version": "1.0.0",
-  "title": "مكتبة dumbmoney — مكتبة dumbmoney للغة APL للغة APL",
-  "description": "مكتبة dumbmoney للغة APL. كلمات عربية للغة APL تلف حزمة dumbmoney.",
-  "entry": "dumbmoney_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dumbmoney"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dumbmoney"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dumbmoney"
+ "name": "dumbmoney",
+ "package": "dumbmoney",
+ "version": "1.0.0",
+ "title": "مكتبة dumbmoney للغة APL",
+ "description": "مكتبة dumbmoney للغة APL. كلمات عربية للغة APL تلف حزمة dumbmoney.",
+ "entry": "dumbmoney_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dumbmoney"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dumbmoney"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dumbmoney"
 }
