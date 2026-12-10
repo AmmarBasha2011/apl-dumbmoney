@@ -3,7 +3,7 @@
  "package": "dumbmoney",
  "version": "1.0.0",
  "title": "مكتبة dumbmoney للغة APL",
- "description": "مكتبة dumbmoney للغة APL. كلمات عربية للغة APL تلف حزمة dumbmoney.",
+ "description": "تحليل فني وتداول كمّي بأسماء عربية: اختبار الأصول ورسم مؤشر MACD.",
  "entry": "dumbmoney_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
